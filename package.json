@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "node scripts/restore-public-assets.mjs && next dev",
-    "build": "node scripts/restore-public-assets.mjs && next build",
+    "build": "node scripts/restore-public-assets.mjs && next build --webpack",
     "start": "next start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
   },
