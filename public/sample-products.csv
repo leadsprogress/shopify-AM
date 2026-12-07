@@ -1,0 +1,3 @@
+name,sku,slug,description,category,composition,packSize,price,mrp,image,alt,classification,prescriptionRequired,authorized,status,lowStock
+Atorquip 10,QM-LN8AUA,atorquip-10,Contains atorvastatin 10 mg. Prescription medicine. Use only as directed by a registered medical practitioner.,"Cardiac Range, Cholesterol Management",ATORVASTATIN 10 MG,10*10,51.56,60.00,/catalog-import/qm-ln8aua.jpeg,Atorquip 10 product pack,Prescription,true,false,draft,5
+Telmiquip 40,QM-RUHFVH,telmiquip-40,Contains telmisartan 40 mg. Prescription medicine. Use only as directed by a registered medical practitioner.,"Cardiac Range, Blood Pressure Care",TELMISARTAN 40 MG,10*10,70.31,90.00,/catalog-import/qm-ruhfvh.jpeg,Telmiquip 40 product pack,Prescription,true,false,draft,5

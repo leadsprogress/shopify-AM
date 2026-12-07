@@ -1,0 +1,1 @@
+import Pharmacy from "./pharmacy"; export default function Page(){return <Pharmacy/>}
